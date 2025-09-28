@@ -1,0 +1,62 @@
+[gd_scene load_steps=4 format=3 uid="uid://cyjtsyfcsxifm"]
+
+[ext_resource type="Script" uid="uid://pexo21870mwv" path="res://scripts/Inicio.gd" id="1_voask"]
+[ext_resource type="Texture2D" uid="uid://7vjc6y6yr3he" path="res://TELE.jpg" id="2_2lsl7"]
+[ext_resource type="Texture2D" uid="uid://d1qlm7y35dck7" path="res://BIENVENID-removebg-preview.png" id="3_2lsl7"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_voask")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+offset_left = 6.0
+offset_top = 4.0
+offset_right = 1153.9752
+offset_bottom = 644.4152
+rotation = -0.0009984241
+color = Color(0.23392546, 0.23392546, 0.23392543, 1)
+
+[node name="Tele" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(544.5, 309.5)
+scale = Vector2(2.4328122, 2.0305557)
+texture = ExtResource("2_2lsl7")
+
+[node name="PaperLabel" type="Label" parent="CanvasLayer"]
+visible = false
+offset_left = 263.0
+offset_top = 428.0
+offset_right = 504.0
+offset_bottom = 521.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 28
+
+[node name="ShowPaperButton" type="Button" parent="CanvasLayer"]
+offset_left = 136.0
+offset_top = 339.0
+offset_right = 361.0
+offset_bottom = 412.0
+theme_override_font_sizes/font_size = 32
+text = "Mostrar papel"
+
+[node name="ContinueButton" type="Button" parent="CanvasLayer"]
+offset_left = 558.0
+offset_top = 344.0
+offset_right = 755.0
+offset_bottom = 422.0
+theme_override_font_sizes/font_size = 35
+text = "Continuar"
+
+[node name="Label" type="Label" parent="CanvasLayer"]
+offset_left = 377.0
+offset_top = 287.0
+offset_right = 529.0
+offset_bottom = 310.0
+text = "INTENTEN ESCAPAR"
+
+[node name="BienvenidRemovebgPreview" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(453, 232)
+texture = ExtResource("3_2lsl7")
+
+[connection signal="pressed" from="CanvasLayer/ShowPaperButton" to="." method="_on_ShowPaperButton_pressed"]
+[connection signal="pressed" from="CanvasLayer/ContinueButton" to="." method="_on_ContinueButton_pressed"]

@@ -1,0 +1,94 @@
+[gd_scene load_steps=5 format=3 uid="uid://be1unqe21orwx"]
+
+[ext_resource type="Script" uid="uid://u24fmptdxe6q" path="res://scripts/Puzzle3.gd" id="1_cc0b4"]
+[ext_resource type="Texture2D" uid="uid://dov1yljehbrsg" path="res://FONDO 2.jpg" id="2_7x703"]
+[ext_resource type="Texture2D" uid="uid://cxlrbjimo1bj2" path="res://descarga-removebg-preview.png" id="3_uvxkn"]
+[ext_resource type="Texture2D" uid="uid://bptpj4mvgal2e" path="res://HABLA-removebg-preview.png" id="4_vxqgh"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_cc0b4")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+offset_right = 1151.0
+offset_bottom = 646.0
+color = Color(0.66716146, 0.27006635, 0.27318937, 1)
+
+[node name="Fondo2" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(517, 433)
+texture = ExtResource("2_7x703")
+
+[node name="DescargaRemovebgPreview" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(707, 579)
+scale = Vector2(1.6776062, 1.7113402)
+texture = ExtResource("3_uvxkn")
+
+[node name="HablaRemovebgPreview" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(853.00006, 473.00006)
+scale = Vector2(0.87643677, 0.7586751)
+texture = ExtResource("4_vxqgh")
+
+[node name="Card1" type="Button" parent="CanvasLayer"]
+offset_left = 174.0
+offset_top = 211.0
+offset_right = 294.0
+offset_bottom = 410.0
+theme_override_font_sizes/font_size = 37
+text = "?"
+
+[node name="Card2" type="Button" parent="CanvasLayer"]
+offset_left = 648.0
+offset_top = 208.0
+offset_right = 764.0
+offset_bottom = 411.0
+theme_override_font_sizes/font_size = 37
+text = "?"
+
+[node name="Card3" type="Button" parent="CanvasLayer"]
+offset_left = 406.0
+offset_top = 209.0
+offset_right = 530.0
+offset_bottom = 412.0
+theme_override_font_sizes/font_size = 37
+text = "?"
+
+[node name="Card4" type="Button" parent="CanvasLayer"]
+offset_left = 892.0
+offset_top = 209.0
+offset_right = 1010.0
+offset_bottom = 416.0
+theme_override_font_sizes/font_size = 37
+text = "?"
+
+[node name="VivosLabel" type="Label" parent="CanvasLayer"]
+offset_left = 67.0
+offset_top = 502.0
+offset_right = 107.0
+offset_bottom = 533.0
+theme_override_font_sizes/font_size = 22
+
+[node name="ResultLabel" type="Label" parent="CanvasLayer"]
+offset_left = 496.0
+offset_top = 41.0
+offset_right = 536.0
+offset_bottom = 64.0
+
+[node name="texto" type="Label" parent="CanvasLayer"]
+offset_left = 343.0
+offset_top = 91.0
+offset_right = 847.0
+offset_bottom = 154.0
+theme_override_colors/font_color = Color(0.973535, 0.9735351, 0.973535, 1)
+theme_override_font_sizes/font_size = 45
+text = "somos 2, encuentranos"
+
+[node name="Label" type="Label" parent="CanvasLayer"]
+offset_left = 721.0
+offset_top = 415.0
+offset_right = 990.0
+offset_bottom = 490.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "SIEMPRE LA AMASTE,PERO NUNCA 
+SE LO DIJISTE,AHORA
+ YA ES TARDE NUNCA VOLVERA"

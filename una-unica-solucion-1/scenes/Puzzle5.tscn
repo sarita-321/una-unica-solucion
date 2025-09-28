@@ -1,0 +1,76 @@
+[gd_scene load_steps=5 format=3 uid="uid://b00b67ju8nl7e"]
+
+[ext_resource type="Script" uid="uid://pdfwt80yrm6e" path="res://scripts/Puzzle5.gd" id="1_na6ax"]
+[ext_resource type="Texture2D" uid="uid://bb4xel3y8qkkd" path="res://2.2.jpg" id="2_hbtx8"]
+[ext_resource type="Texture2D" uid="uid://cxlrbjimo1bj2" path="res://descarga-removebg-preview.png" id="3_ito66"]
+[ext_resource type="Texture2D" uid="uid://bptpj4mvgal2e" path="res://HABLA-removebg-preview.png" id="4_qbf4r"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_na6ax")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+offset_right = 1148.0
+offset_bottom = 649.0
+color = Color(0.33647633, 0.22362015, 0.012504321, 1)
+
+[node name="2_2" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(576, 318.5)
+scale = Vector2(2.5466666, 2.5833337)
+texture = ExtResource("2_hbtx8")
+
+[node name="DescargaRemovebgPreview" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(118, 561)
+scale = Vector2(1.4855212, 1.4716498)
+texture = ExtResource("3_ito66")
+
+[node name="HablaRemovebgPreview" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(166, 465.99997)
+scale = Vector2(0.52011496, 0.49053627)
+texture = ExtResource("4_qbf4r")
+
+[node name="AdivinanzaLabel" type="Label" parent="CanvasLayer"]
+offset_left = 307.0
+offset_top = 66.0
+offset_right = 597.0
+offset_bottom = 149.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 22
+
+[node name="Input" type="LineEdit" parent="CanvasLayer"]
+offset_left = 342.0
+offset_top = 319.0
+offset_right = 740.0
+offset_bottom = 372.0
+
+[node name="ComprobarButton" type="Button" parent="CanvasLayer"]
+offset_left = 799.0
+offset_top = 321.0
+offset_right = 931.0
+offset_bottom = 369.0
+text = "presiona"
+
+[node name="MensajeLabel" type="Label" parent="CanvasLayer"]
+offset_left = 292.0
+offset_top = 452.0
+offset_right = 332.0
+offset_bottom = 475.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+
+[node name="VivosLabel" type="Label" parent="CanvasLayer"]
+offset_left = 649.0
+offset_top = 508.0
+offset_right = 689.0
+offset_bottom = 531.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="CanvasLayer"]
+offset_left = 91.0
+offset_top = 414.0
+offset_right = 245.0
+offset_bottom = 489.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "JAJAJAJJ TU 
+HERMANITA MARIA,
+NUNCA VOLVERA"

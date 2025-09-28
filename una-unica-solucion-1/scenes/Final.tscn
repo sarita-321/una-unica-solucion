@@ -1,0 +1,73 @@
+[gd_scene load_steps=5 format=3 uid="uid://7pub5ntkcohr"]
+
+[ext_resource type="Script" uid="uid://coqtbxc7vpxyo" path="res://scripts/Final.gd" id="1_jncbw"]
+[ext_resource type="Texture2D" uid="uid://7vjc6y6yr3he" path="res://TELE.jpg" id="2_xiy6r"]
+[ext_resource type="Texture2D" uid="uid://cxlrbjimo1bj2" path="res://descarga-removebg-preview.png" id="3_qg2dv"]
+[ext_resource type="Texture2D" uid="uid://bptpj4mvgal2e" path="res://HABLA-removebg-preview.png" id="4_sfde1"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_jncbw")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+offset_right = 1180.0
+offset_bottom = 693.0
+color = Color(3.6098064e-07, 0.29947832, 0.2995943, 1)
+
+[node name="Tele" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(547, 325)
+scale = Vector2(2.5359375, 2.1555552)
+texture = ExtResource("2_xiy6r")
+
+[node name="DescargaRemovebgPreview" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(649, 292)
+scale = Vector2(1.59556, 1.3505155)
+texture = ExtResource("3_qg2dv")
+
+[node name="HablaRemovebgPreview" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(660, 187)
+scale = Vector2(0.69755733, 0.42981073)
+texture = ExtResource("4_sfde1")
+
+[node name="FinalLabel" type="Label" parent="CanvasLayer"]
+offset_left = 181.0
+offset_top = 134.0
+offset_right = 221.0
+offset_bottom = 157.0
+
+[node name="RestartButton" type="Button" parent="CanvasLayer"]
+offset_left = 140.0
+offset_top = 427.0
+offset_right = 385.0
+offset_bottom = 501.0
+theme_override_colors/font_color = Color(0.7665922, 0.18723652, 0.25103015, 1)
+theme_override_colors/icon_disabled_color = Color(0.09019608, 1, 1, 0.4)
+theme_override_font_sizes/font_size = 37
+text = "REINICIAR"
+
+[node name="QuitButton" type="Button" parent="CanvasLayer"]
+offset_left = 507.0
+offset_top = 430.0
+offset_right = 735.0
+offset_bottom = 500.0
+theme_override_colors/font_color = Color(0.8346661, 0.22393209, 0.31294596, 1)
+theme_override_font_sizes/font_size = 37
+text = "SALIR"
+
+[node name="Label" type="Label" parent="CanvasLayer"]
+offset_left = 557.0
+offset_top = 166.0
+offset_right = 765.0
+offset_bottom = 198.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "ERA LA UNICA SOLUCION"
+
+[node name="Label2" type="Label" parent="CanvasLayer"]
+offset_left = 402.0
+offset_top = 229.0
+offset_right = 448.0
+offset_bottom = 266.0
+theme_override_colors/font_color = Color(0.94816023, 0.45455164, 0.5062722, 1)
+theme_override_font_sizes/font_size = 58
+text = "FINAL"

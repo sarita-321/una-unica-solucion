@@ -1,0 +1,103 @@
+[gd_scene load_steps=5 format=3 uid="uid://4oc4ys2o07pn"]
+
+[ext_resource type="Script" uid="uid://dx0b7c8b7b0c0" path="res://scripts/Puzzle2.gd" id="1_4afsk"]
+[ext_resource type="Texture2D" uid="uid://b6a5v6avh8pfp" path="res://FONDO 3.jpg" id="2_6qnal"]
+[ext_resource type="Texture2D" uid="uid://cxlrbjimo1bj2" path="res://descarga-removebg-preview.png" id="3_ay4gq"]
+[ext_resource type="Texture2D" uid="uid://bptpj4mvgal2e" path="res://HABLA-removebg-preview.png" id="4_t1lqm"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_4afsk")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 1150.0
+offset_bottom = 651.0
+
+[node name="Fondo3" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(578, 318)
+scale = Vector2(0.63697916, 0.6212964)
+texture = ExtResource("2_6qnal")
+
+[node name="DescargaRemovebgPreview" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(904, 582)
+scale = Vector2(1.6351352, 1.6958762)
+texture = ExtResource("3_ay4gq")
+
+[node name="HablaRemovebgPreview" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(987, 468)
+scale = Vector2(0.58333325, 0.69321746)
+texture = ExtResource("4_t1lqm")
+
+[node name="B1" type="Button" parent="CanvasLayer"]
+offset_left = 213.0
+offset_top = 331.0
+offset_right = 373.0
+offset_bottom = 401.0
+theme_override_font_sizes/font_size = 30
+text = "rojo"
+
+[node name="B2" type="Button" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = -0.157
+anchor_top = 0.048
+anchor_right = -0.157
+anchor_bottom = 0.048
+offset_left = 691.864
+offset_top = 294.896
+offset_right = 850.864
+offset_bottom = 368.896
+theme_override_font_sizes/font_size = 30
+text = "amarillo"
+
+[node name="B3" type="Button" parent="CanvasLayer"]
+offset_left = 792.0
+offset_top = 327.0
+offset_right = 951.0
+offset_bottom = 399.0
+theme_override_font_sizes/font_size = 30
+text = "verde"
+
+[node name="ResultLabel" type="Label" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_right = 0.162
+anchor_bottom = 0.113000005
+offset_left = 626.0
+offset_top = 239.0
+offset_right = 656.376
+offset_bottom = 207.776
+theme_override_colors/font_color = Color(0.8374879, 0.22404489, 0.28618348, 1)
+
+[node name="VivosLabel" type="Label" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_right = 0.07700001
+anchor_bottom = 0.065000005
+offset_left = 228.0
+offset_top = 486.0
+offset_right = 179.29599
+offset_bottom = 471.88
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 20
+
+[node name="secuencia" type="Label" parent="CanvasLayer"]
+offset_left = 232.0
+offset_top = 26.0
+offset_right = 812.0
+offset_bottom = 215.0
+theme_override_colors/font_color = Color(0.9852814, 0.9852814, 0.9852814, 1)
+theme_override_font_sizes/font_size = 44
+text = "Mi primer color te advierte.
+Mi segundo te prohíbe.
+Mi tercero te permite."
+
+[node name="Label" type="Label" parent="CanvasLayer"]
+offset_left = 910.0
+offset_top = 409.0
+offset_right = 1177.0
+offset_bottom = 484.0
+theme_override_colors/font_color = Color(0.050510764, 0.050510757, 0.050510757, 1)
+text = "¿Y TU MEJOR AMIGO 
+DONDE ESTA?
+MURIO VERDAD...."

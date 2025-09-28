@@ -1,0 +1,98 @@
+[gd_scene load_steps=5 format=3 uid="uid://bkhpvxvgomjmq"]
+
+[ext_resource type="Script" uid="uid://b6f7raka25ure" path="res://scripts/Puzzle1.gd" id="1_hkk7j"]
+[ext_resource type="Texture2D" uid="uid://cpsg502ip62hw" path="res://FONDO 1.jpg" id="2_56rdm"]
+[ext_resource type="Texture2D" uid="uid://bptpj4mvgal2e" path="res://HABLA-removebg-preview.png" id="3_rwjgj"]
+[ext_resource type="Texture2D" uid="uid://cxlrbjimo1bj2" path="res://descarga-removebg-preview.png" id="4_hdkpb"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_hkk7j")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+offset_left = 756.0
+offset_top = 492.0
+offset_right = 985.0
+offset_bottom = 577.0
+color = Color(0.90359825, 0.90359825, 0.9035982, 1)
+
+[node name="Fondo1" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(574.5, 322.5)
+scale = Vector2(1.8741828, 1.5612744)
+texture = ExtResource("2_56rdm")
+
+[node name="HablaRemovebgPreview" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(992, 468.99997)
+rotation = -0.007371743
+scale = Vector2(0.47453114, 0.44064185)
+texture = ExtResource("3_rwjgj")
+
+[node name="DescargaRemovebgPreview" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(972.00006, 559.00006)
+scale = Vector2(1.5627414, 1.7113404)
+texture = ExtResource("4_hdkpb")
+
+[node name="Label" type="Label" parent="CanvasLayer"]
+offset_left = 57.0
+offset_top = 39.0
+offset_right = 1106.0
+offset_bottom = 326.0
+theme_override_font_sizes/font_size = 40
+text = "No soy un museo, pero guardo la Mona Lisa.
+Mis panaderías hornean croissants 
+y bajo mi arco triunfal desfilan los que la 
+victoria divisan"
+
+[node name="Option1" type="Button" parent="CanvasLayer"]
+offset_left = 450.0
+offset_top = 310.0
+offset_right = 614.0
+offset_bottom = 381.0
+theme_override_font_sizes/font_size = 45
+text = "Madrid"
+
+[node name="Option2" type="Button" parent="CanvasLayer"]
+offset_left = 199.0
+offset_top = 311.0
+offset_right = 315.0
+offset_bottom = 382.0
+theme_override_font_sizes/font_size = 45
+text = "París"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="CanvasLayer/Option2"]
+volume_db = 24.0
+
+[node name="Option3" type="Button" parent="CanvasLayer"]
+offset_left = 768.0
+offset_top = 312.0
+offset_right = 901.0
+offset_bottom = 383.0
+theme_override_font_sizes/font_size = 45
+text = "Roma"
+
+[node name="ResultLabel" type="Label" parent="CanvasLayer"]
+offset_left = 439.0
+offset_top = 275.0
+offset_right = 479.0
+offset_bottom = 303.0
+theme_override_colors/font_color = Color(0.49221647, 0.13237923, 0.1916067, 1)
+theme_override_font_sizes/font_size = 20
+
+[node name="VivosLabel" type="Label" parent="CanvasLayer"]
+offset_left = 69.0
+offset_top = 429.0
+offset_right = 118.0
+offset_bottom = 464.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 25
+
+[node name="Label2" type="Label" parent="CanvasLayer"]
+offset_left = 939.0
+offset_top = 419.0
+offset_right = 1180.0
+offset_bottom = 494.0
+theme_override_colors/font_color = Color(0.067437746, 0.06743774, 0.06743772, 1)
+text = "NO TODOS
+LO LOGRARAN 
+JAJAJ"

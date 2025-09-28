@@ -1,0 +1,76 @@
+[gd_scene load_steps=5 format=3 uid="uid://dnbayi4pkyvhq"]
+
+[ext_resource type="Script" uid="uid://p3277tv34ed6" path="res://scripts/Puzzle6.gd" id="1_au5sx"]
+[ext_resource type="Texture2D" uid="uid://2rmt8e7xx1uk" path="res://fondo.jpg" id="2_66w6g"]
+[ext_resource type="Texture2D" uid="uid://bptpj4mvgal2e" path="res://HABLA-removebg-preview.png" id="3_myx1m"]
+[ext_resource type="Texture2D" uid="uid://cxlrbjimo1bj2" path="res://descarga-removebg-preview.png" id="4_3godp"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_au5sx")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+offset_right = 1145.0
+offset_bottom = 658.0
+color = Color(0, 0.8472733, 0.9614126, 1)
+
+[node name="Fondo" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(576, 317)
+scale = Vector2(4.2985077, 3.606383)
+texture = ExtResource("2_66w6g")
+
+[node name="HablaRemovebgPreview" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(933, 213.50002)
+scale = Vector2(1.1091954, 0.83596224)
+texture = ExtResource("3_myx1m")
+
+[node name="DescargaRemovebgPreview" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(914.5, 384.5)
+scale = Vector2(1.8880311, 2.1288657)
+texture = ExtResource("4_3godp")
+
+[node name="HintLabel" type="Label" parent="CanvasLayer"]
+offset_left = 78.0
+offset_top = 26.0
+offset_right = 118.0
+offset_bottom = 66.0
+theme_override_font_sizes/font_size = 29
+
+[node name="Input" type="LineEdit" parent="CanvasLayer"]
+offset_left = 338.0
+offset_top = 434.0
+offset_right = 752.0
+offset_bottom = 483.0
+
+[node name="CheckButton" type="Button" parent="CanvasLayer"]
+offset_left = 458.0
+offset_top = 251.0
+offset_right = 624.0
+offset_bottom = 321.0
+theme_override_font_sizes/font_size = 22
+text = "PRESIONA"
+
+[node name="ResultLabel" type="Label" parent="CanvasLayer"]
+offset_left = 715.0
+offset_top = 551.0
+offset_right = 755.0
+offset_bottom = 609.0
+theme_override_font_sizes/font_size = 20
+
+[node name="VivosLabel" type="Label" parent="CanvasLayer"]
+offset_left = 106.0
+offset_top = 540.0
+offset_right = 146.0
+offset_bottom = 568.0
+theme_override_font_sizes/font_size = 20
+
+[node name="Label" type="Label" parent="CanvasLayer"]
+offset_left = 768.0
+offset_top = 161.0
+offset_right = 1108.0
+offset_bottom = 236.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "AHORA ESTAS SOLO TU HERMANO TAMBIEN
+MURIO,YA NO TE QUEDA NADIE,
+PERO Y ¿QUIEN LOS MATO?"
